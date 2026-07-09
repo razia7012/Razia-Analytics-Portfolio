@@ -1,4 +1,4 @@
-# Razia Analytics Portfolio
+# Analytics Portfolio
 
 Welcome to my Data Analytics Portfolio.
 
